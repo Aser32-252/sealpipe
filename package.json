@@ -1,0 +1,25 @@
+{
+  "name": "sealpipe",
+  "version": "2.2.1",
+  "description": "Zero-dependency authenticated & encrypted socket tunnel with stream multiplexing and TLS/WebSocket transport",
+  "license": "AGPL-3.0-only",
+  "contributors": [
+    {
+      "name": "Jing Lee"
+    }
+  ],
+  "type": "module",
+  "main": "./tunnel.mjs",
+  "exports": {
+    ".": "./tunnel.mjs",
+    "./mux": "./mux.mjs",
+    "./transport": "./transport.mjs",
+    "./crypto": "./crypto.mjs"
+  },
+  "bin": {
+    "sealpipe": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
