@@ -164,7 +164,9 @@ function cmdKeygen(argv) {
   const id = generateIdentity(values.name);
 
   fs.writeFileSync(privPath, id.privateKeyPem, { mode: 0o600 });
-  fs.chmodSync(privPath, 0o600);
+  if (process.platform !== 'win32') {
+    fs.chmodSync(privPath, 0o600);
+  }
   fs.writeFileSync(pubPath, `${id.publicKeyLine}\n`, { mode: 0o644 });
 
   console.error(`Generated Ed25519 identity:`);
