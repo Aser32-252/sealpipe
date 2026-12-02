@@ -1,6 +1,6 @@
 {
   "name": "sealpipe",
-  "version": "2.4.1",
+  "version": "2.4.4",
   "description": "Zero-dependency authenticated & encrypted socket tunnel with stream multiplexing and TLS/WebSocket transport",
   "license": "AGPL-3.0-only",
   "contributors": [
